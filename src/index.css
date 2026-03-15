@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  background-color: #eef2f7;
+}
+
+.card {
+  border: none !important;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.badge {
+  font-size: 0.75rem;
+  padding: 4px 10px;
+}
